@@ -1,0 +1,1598 @@
+{
+  "schemaVersion": 2,
+  "examId": "MAT-VII-ASAS-2627",
+  "school": "MTs Negeri 3 Kabupaten Gorontalo",
+  "subject": "Matematika",
+  "topic": "Bilangan Bulat dan Bilangan Rasional",
+  "grade": "VII",
+  "academicYear": "2026/2027",
+  "sourceQuestions": 25,
+  "totalVariants": 75,
+  "source": "Naskah_Soal_Matematika_VII_MTsN3_KabGor.html",
+  "questions": [
+    {
+      "id": "M7-01-A",
+      "family": "01",
+      "sourceNo": 1,
+      "variant": 1,
+      "level": 1,
+      "type": "numeric_multi",
+      "subtopic": "Bilangan Bulat",
+      "prompt": "Selesaikan penjumlahan dan pengurangan bilangan bulat berikut.",
+      "difficulty": -1.6,
+      "active": true,
+      "version": 1,
+      "timeOverride": 0,
+      "parts": [
+        {
+          "label": "a",
+          "prompt": "−5 + 3"
+        },
+        {
+          "label": "b",
+          "prompt": "−6 + (−4)"
+        },
+        {
+          "label": "c",
+          "prompt": "2 + (−7)"
+        },
+        {
+          "label": "d",
+          "prompt": "−3 − 4"
+        },
+        {
+          "label": "e",
+          "prompt": "2 − 6"
+        }
+      ]
+    },
+    {
+      "id": "M7-01-B",
+      "family": "01",
+      "sourceNo": 1,
+      "variant": 2,
+      "level": 1,
+      "type": "numeric_multi",
+      "subtopic": "Bilangan Bulat",
+      "prompt": "Hitung hasil setiap operasi penjumlahan atau pengurangan berikut.",
+      "difficulty": -1.25,
+      "active": true,
+      "version": 1,
+      "timeOverride": 0,
+      "parts": [
+        {
+          "label": "a",
+          "prompt": "−8 + 5"
+        },
+        {
+          "label": "b",
+          "prompt": "−9 + (−3)"
+        },
+        {
+          "label": "c",
+          "prompt": "4 + (−11)"
+        },
+        {
+          "label": "d",
+          "prompt": "−7 − 6"
+        },
+        {
+          "label": "e",
+          "prompt": "5 − 12"
+        }
+      ]
+    },
+    {
+      "id": "M7-01-C",
+      "family": "01",
+      "sourceNo": 1,
+      "variant": 3,
+      "level": 1,
+      "type": "numeric_multi",
+      "subtopic": "Bilangan Bulat",
+      "prompt": "Tentukan hasil operasi penjumlahan dan pengurangan bilangan bulat.",
+      "difficulty": -0.9,
+      "active": true,
+      "version": 1,
+      "timeOverride": 0,
+      "parts": [
+        {
+          "label": "a",
+          "prompt": "−12 + 8"
+        },
+        {
+          "label": "b",
+          "prompt": "−5 + (−9)"
+        },
+        {
+          "label": "c",
+          "prompt": "6 + (−15)"
+        },
+        {
+          "label": "d",
+          "prompt": "−4 − 8"
+        },
+        {
+          "label": "e",
+          "prompt": "3 − 10"
+        }
+      ]
+    },
+    {
+      "id": "M7-02-A",
+      "family": "02",
+      "sourceNo": 2,
+      "variant": 1,
+      "level": 1,
+      "type": "numeric_multi",
+      "subtopic": "Bilangan Bulat",
+      "prompt": "Hitung hasil perkalian dan pembagian bilangan bulat berikut.",
+      "difficulty": -1.6,
+      "active": true,
+      "version": 1,
+      "timeOverride": 0,
+      "parts": [
+        {
+          "label": "a",
+          "prompt": "12 × (−4)"
+        },
+        {
+          "label": "b",
+          "prompt": "(−7) × (−8)"
+        },
+        {
+          "label": "c",
+          "prompt": "54 ÷ (−6)"
+        },
+        {
+          "label": "d",
+          "prompt": "(−100) ÷ (−5)"
+        },
+        {
+          "label": "e",
+          "prompt": "(−15) × 3"
+        }
+      ]
+    },
+    {
+      "id": "M7-02-B",
+      "family": "02",
+      "sourceNo": 2,
+      "variant": 2,
+      "level": 1,
+      "type": "numeric_multi",
+      "subtopic": "Bilangan Bulat",
+      "prompt": "Tentukan hasil perkalian dan pembagian bilangan bulat berikut.",
+      "difficulty": -1.25,
+      "active": true,
+      "version": 1,
+      "timeOverride": 0,
+      "parts": [
+        {
+          "label": "a",
+          "prompt": "14 × (−3)"
+        },
+        {
+          "label": "b",
+          "prompt": "(−6) × (−9)"
+        },
+        {
+          "label": "c",
+          "prompt": "72 ÷ (−8)"
+        },
+        {
+          "label": "d",
+          "prompt": "(−96) ÷ (−6)"
+        },
+        {
+          "label": "e",
+          "prompt": "(−18) × 4"
+        }
+      ]
+    },
+    {
+      "id": "M7-02-C",
+      "family": "02",
+      "sourceNo": 2,
+      "variant": 3,
+      "level": 1,
+      "type": "numeric_multi",
+      "subtopic": "Bilangan Bulat",
+      "prompt": "Selesaikan operasi perkalian dan pembagian bilangan bulat.",
+      "difficulty": -0.9,
+      "active": true,
+      "version": 1,
+      "timeOverride": 0,
+      "parts": [
+        {
+          "label": "a",
+          "prompt": "16 × (−5)"
+        },
+        {
+          "label": "b",
+          "prompt": "(−9) × (−7)"
+        },
+        {
+          "label": "c",
+          "prompt": "84 ÷ (−7)"
+        },
+        {
+          "label": "d",
+          "prompt": "(−144) ÷ (−12)"
+        },
+        {
+          "label": "e",
+          "prompt": "(−24) × 3"
+        }
+      ]
+    },
+    {
+      "id": "M7-03-A",
+      "family": "03",
+      "sourceNo": 3,
+      "variant": 1,
+      "level": 2,
+      "type": "mcq",
+      "subtopic": "KPK dan FPB",
+      "prompt": "Bus Harapan berangkat setiap 15 menit dan Bus Sentosa setiap 20 menit. Jika keduanya berangkat bersama pukul 07.00, pukul berapakah mereka berangkat bersama untuk kedua kalinya?",
+      "difficulty": -0.25,
+      "active": true,
+      "version": 1,
+      "timeOverride": 0,
+      "options": [
+        "07.35",
+        "07.45",
+        "08.00",
+        "08.15"
+      ]
+    },
+    {
+      "id": "M7-03-B",
+      "family": "03",
+      "sourceNo": 3,
+      "variant": 2,
+      "level": 2,
+      "type": "mcq",
+      "subtopic": "KPK dan FPB",
+      "prompt": "Bus Harapan berangkat setiap 12 menit dan Bus Sentosa setiap 18 menit. Jika keduanya berangkat bersama pukul 07.15, pukul berapakah mereka berangkat bersama untuk kedua kalinya?",
+      "difficulty": 0.1,
+      "active": true,
+      "version": 1,
+      "timeOverride": 0,
+      "options": [
+        "07.33",
+        "07.45",
+        "07.51",
+        "08.15"
+      ]
+    },
+    {
+      "id": "M7-03-C",
+      "family": "03",
+      "sourceNo": 3,
+      "variant": 3,
+      "level": 2,
+      "type": "mcq",
+      "subtopic": "KPK dan FPB",
+      "prompt": "Bus Harapan berangkat setiap 10 menit dan Bus Sentosa setiap 15 menit. Jika keduanya berangkat bersama pukul 06.30, pukul berapakah mereka berangkat bersama untuk kedua kalinya?",
+      "difficulty": 0.45,
+      "active": true,
+      "version": 1,
+      "timeOverride": 0,
+      "options": [
+        "06.40",
+        "06.45",
+        "07.00",
+        "07.15"
+      ]
+    },
+    {
+      "id": "M7-04-A",
+      "family": "04",
+      "sourceNo": 4,
+      "variant": 1,
+      "level": 2,
+      "type": "mcq",
+      "subtopic": "KPK dan FPB",
+      "prompt": "Ibu Fatimah memiliki 24 pulpen dan 36 buku tulis untuk dibuat paket hadiah identik tanpa sisa. Berapa jumlah paket terbanyak yang dapat dibuat?",
+      "difficulty": -0.25,
+      "active": true,
+      "version": 1,
+      "timeOverride": 0,
+      "options": [
+        "12 paket",
+        "18 paket",
+        "24 paket",
+        "6 paket"
+      ]
+    },
+    {
+      "id": "M7-04-B",
+      "family": "04",
+      "sourceNo": 4,
+      "variant": 2,
+      "level": 2,
+      "type": "mcq",
+      "subtopic": "KPK dan FPB",
+      "prompt": "Ibu Fatimah memiliki 18 pulpen dan 30 buku tulis untuk dibuat paket hadiah identik tanpa sisa. Berapa jumlah paket terbanyak yang dapat dibuat?",
+      "difficulty": 0.1,
+      "active": true,
+      "version": 1,
+      "timeOverride": 0,
+      "options": [
+        "12 paket",
+        "3 paket",
+        "6 paket",
+        "9 paket"
+      ]
+    },
+    {
+      "id": "M7-04-C",
+      "family": "04",
+      "sourceNo": 4,
+      "variant": 3,
+      "level": 2,
+      "type": "mcq",
+      "subtopic": "KPK dan FPB",
+      "prompt": "Ibu Fatimah memiliki 42 pulpen dan 56 buku tulis untuk dibuat paket hadiah identik tanpa sisa. Berapa jumlah paket terbanyak yang dapat dibuat?",
+      "difficulty": 0.45,
+      "active": true,
+      "version": 1,
+      "timeOverride": 0,
+      "options": [
+        "14 paket",
+        "21 paket",
+        "28 paket",
+        "7 paket"
+      ]
+    },
+    {
+      "id": "M7-05-A",
+      "family": "05",
+      "sourceNo": 5,
+      "variant": 1,
+      "level": 1,
+      "type": "mcq",
+      "subtopic": "Bilangan Bulat",
+      "prompt": "Seorang pedagang mempunyai modal Rp80.000 dan mengalami kerugian Rp15.000. Manakah penjumlahan bilangan bulat yang tepat untuk menyatakan sisa uangnya?",
+      "difficulty": -1.6,
+      "active": true,
+      "version": 1,
+      "timeOverride": 0,
+      "options": [
+        "(−80.000) + (−15.000) = −95.000",
+        "(−80.000) + 15.000 = −65.000",
+        "80.000 + (−15.000) = 65.000",
+        "80.000 + 15.000 = 95.000"
+      ]
+    },
+    {
+      "id": "M7-05-B",
+      "family": "05",
+      "sourceNo": 5,
+      "variant": 2,
+      "level": 1,
+      "type": "mcq",
+      "subtopic": "Bilangan Bulat",
+      "prompt": "Seorang pedagang mempunyai modal Rp90.000 dan mengalami kerugian Rp25.000. Manakah penjumlahan bilangan bulat yang tepat untuk menyatakan sisa uangnya?",
+      "difficulty": -1.25,
+      "active": true,
+      "version": 1,
+      "timeOverride": 0,
+      "options": [
+        "(−90.000) + (−25.000) = −115.000",
+        "(−90.000) + 25.000 = −65.000",
+        "90.000 + (−25.000) = 65.000",
+        "90.000 + 25.000 = 115.000"
+      ]
+    },
+    {
+      "id": "M7-05-C",
+      "family": "05",
+      "sourceNo": 5,
+      "variant": 3,
+      "level": 1,
+      "type": "mcq",
+      "subtopic": "Bilangan Bulat",
+      "prompt": "Seorang pedagang mempunyai modal Rp75.000 dan mengalami kerugian Rp20.000. Manakah penjumlahan bilangan bulat yang tepat untuk menyatakan sisa uangnya?",
+      "difficulty": -0.9,
+      "active": true,
+      "version": 1,
+      "timeOverride": 0,
+      "options": [
+        "(−75.000) + (−20.000) = −95.000",
+        "(−75.000) + 20.000 = −55.000",
+        "75.000 + (−20.000) = 55.000",
+        "75.000 + 20.000 = 95.000"
+      ]
+    },
+    {
+      "id": "M7-06-A",
+      "family": "06",
+      "sourceNo": 6,
+      "variant": 1,
+      "level": 2,
+      "type": "mcq",
+      "subtopic": "Bilangan Bulat",
+      "prompt": "Skor awal Zaki 150 poin. Ia mendapat bonus 85 poin, kemudian berkurang 120 poin, dan kembali bertambah 40 poin. Berapa skor akhirnya?",
+      "difficulty": -0.25,
+      "active": true,
+      "version": 1,
+      "timeOverride": 0,
+      "options": [
+        "115 poin",
+        "155 poin",
+        "195 poin",
+        "395 poin"
+      ]
+    },
+    {
+      "id": "M7-06-B",
+      "family": "06",
+      "sourceNo": 6,
+      "variant": 2,
+      "level": 2,
+      "type": "mcq",
+      "subtopic": "Bilangan Bulat",
+      "prompt": "Skor awal Zaki 200 poin. Ia mendapat bonus 65 poin, kemudian berkurang 95 poin, dan kembali bertambah 30 poin. Berapa skor akhirnya?",
+      "difficulty": 0.1,
+      "active": true,
+      "version": 1,
+      "timeOverride": 0,
+      "options": [
+        "100 poin",
+        "200 poin",
+        "230 poin",
+        "390 poin"
+      ]
+    },
+    {
+      "id": "M7-06-C",
+      "family": "06",
+      "sourceNo": 6,
+      "variant": 3,
+      "level": 2,
+      "type": "mcq",
+      "subtopic": "Bilangan Bulat",
+      "prompt": "Skor awal Zaki 125 poin. Ia mendapat bonus 75 poin, kemudian berkurang 110 poin, dan kembali bertambah 50 poin. Berapa skor akhirnya?",
+      "difficulty": 0.45,
+      "active": true,
+      "version": 1,
+      "timeOverride": 0,
+      "options": [
+        "140 poin",
+        "240 poin",
+        "360 poin",
+        "90 poin"
+      ]
+    },
+    {
+      "id": "M7-07-A",
+      "family": "07",
+      "sourceNo": 7,
+      "variant": 1,
+      "level": 1,
+      "type": "numeric",
+      "subtopic": "Bilangan Bulat",
+      "prompt": "Di perpustakaan terdapat 15 buku. Pak Ahmad menambah 8 buku, lalu seorang siswa meminjam 5 buku. Berapa buku yang tersisa?",
+      "difficulty": -1.6,
+      "active": true,
+      "version": 1,
+      "timeOverride": 0
+    },
+    {
+      "id": "M7-07-B",
+      "family": "07",
+      "sourceNo": 7,
+      "variant": 2,
+      "level": 1,
+      "type": "numeric",
+      "subtopic": "Bilangan Bulat",
+      "prompt": "Di perpustakaan terdapat 21 buku. Pak Ahmad menambah 9 buku, lalu seorang siswa meminjam 7 buku. Berapa buku yang tersisa?",
+      "difficulty": -1.25,
+      "active": true,
+      "version": 1,
+      "timeOverride": 0
+    },
+    {
+      "id": "M7-07-C",
+      "family": "07",
+      "sourceNo": 7,
+      "variant": 3,
+      "level": 1,
+      "type": "numeric",
+      "subtopic": "Bilangan Bulat",
+      "prompt": "Di perpustakaan terdapat 18 buku. Pak Ahmad menambah 12 buku, lalu seorang siswa meminjam 8 buku. Berapa buku yang tersisa?",
+      "difficulty": -0.9,
+      "active": true,
+      "version": 1,
+      "timeOverride": 0
+    },
+    {
+      "id": "M7-08-A",
+      "family": "08",
+      "sourceNo": 8,
+      "variant": 1,
+      "level": 1,
+      "type": "numeric",
+      "subtopic": "Bilangan Bulat",
+      "prompt": "Setiap keterlambatan mendapat poin kedisiplinan -15. Jika total poin seorang siswa -75, berapa kali ia terlambat?",
+      "difficulty": -1.6,
+      "active": true,
+      "version": 1,
+      "timeOverride": 0
+    },
+    {
+      "id": "M7-08-B",
+      "family": "08",
+      "sourceNo": 8,
+      "variant": 2,
+      "level": 1,
+      "type": "numeric",
+      "subtopic": "Bilangan Bulat",
+      "prompt": "Setiap keterlambatan mendapat poin kedisiplinan -12. Jika total poin seorang siswa -84, berapa kali ia terlambat?",
+      "difficulty": -1.25,
+      "active": true,
+      "version": 1,
+      "timeOverride": 0
+    },
+    {
+      "id": "M7-08-C",
+      "family": "08",
+      "sourceNo": 8,
+      "variant": 3,
+      "level": 1,
+      "type": "numeric",
+      "subtopic": "Bilangan Bulat",
+      "prompt": "Setiap keterlambatan mendapat poin kedisiplinan -20. Jika total poin seorang siswa -120, berapa kali ia terlambat?",
+      "difficulty": -0.9,
+      "active": true,
+      "version": 1,
+      "timeOverride": 0
+    },
+    {
+      "id": "M7-09-A",
+      "family": "09",
+      "sourceNo": 9,
+      "variant": 1,
+      "level": 1,
+      "type": "mcq",
+      "subtopic": "Bilangan Rasional",
+      "prompt": "Kelas VII terdiri atas 32 siswa, 15 di antaranya perempuan. Pecahan yang menyatakan jumlah perempuan terhadap seluruh siswa adalah ...",
+      "difficulty": -1.6,
+      "active": true,
+      "version": 1,
+      "timeOverride": 0,
+      "options": [
+        "15/17",
+        "15/32",
+        "17/32",
+        "32/15"
+      ]
+    },
+    {
+      "id": "M7-09-B",
+      "family": "09",
+      "sourceNo": 9,
+      "variant": 2,
+      "level": 1,
+      "type": "mcq",
+      "subtopic": "Bilangan Rasional",
+      "prompt": "Kelas VII terdiri atas 36 siswa, 17 di antaranya perempuan. Pecahan yang menyatakan jumlah perempuan terhadap seluruh siswa adalah ...",
+      "difficulty": -1.25,
+      "active": true,
+      "version": 1,
+      "timeOverride": 0,
+      "options": [
+        "17/19",
+        "17/36",
+        "19/36",
+        "36/17"
+      ]
+    },
+    {
+      "id": "M7-09-C",
+      "family": "09",
+      "sourceNo": 9,
+      "variant": 3,
+      "level": 1,
+      "type": "mcq",
+      "subtopic": "Bilangan Rasional",
+      "prompt": "Kelas VII terdiri atas 40 siswa, 18 di antaranya perempuan. Pecahan yang menyatakan jumlah perempuan terhadap seluruh siswa adalah ...",
+      "difficulty": -0.9,
+      "active": true,
+      "version": 1,
+      "timeOverride": 0,
+      "options": [
+        "18/22",
+        "18/40",
+        "22/40",
+        "40/18"
+      ]
+    },
+    {
+      "id": "M7-10-A",
+      "family": "10",
+      "sourceNo": 10,
+      "variant": 1,
+      "level": 1,
+      "type": "mcq",
+      "subtopic": "Bilangan Rasional",
+      "prompt": "Sebuah pizza dibagi menjadi 8 bagian sama besar. Ayah memakan 2 bagian dan Adik 3 bagian. Berapa bagian pizza yang tersisa?",
+      "difficulty": -1.6,
+      "active": true,
+      "version": 1,
+      "timeOverride": 0,
+      "options": [
+        "2/8",
+        "3/8",
+        "5/8",
+        "8/8"
+      ]
+    },
+    {
+      "id": "M7-10-B",
+      "family": "10",
+      "sourceNo": 10,
+      "variant": 2,
+      "level": 1,
+      "type": "mcq",
+      "subtopic": "Bilangan Rasional",
+      "prompt": "Sebuah pizza dibagi menjadi 12 bagian sama besar. Ayah memakan 4 bagian dan Adik 5 bagian. Berapa bagian pizza yang tersisa?",
+      "difficulty": -1.25,
+      "active": true,
+      "version": 1,
+      "timeOverride": 0,
+      "options": [
+        "3/12",
+        "4/12",
+        "5/12",
+        "9/12"
+      ]
+    },
+    {
+      "id": "M7-10-C",
+      "family": "10",
+      "sourceNo": 10,
+      "variant": 3,
+      "level": 1,
+      "type": "mcq",
+      "subtopic": "Bilangan Rasional",
+      "prompt": "Sebuah pizza dibagi menjadi 10 bagian sama besar. Ayah memakan 3 bagian dan Adik 2 bagian. Berapa bagian pizza yang tersisa?",
+      "difficulty": -0.9,
+      "active": true,
+      "version": 1,
+      "timeOverride": 0,
+      "options": [
+        "10/10",
+        "2/10",
+        "3/10",
+        "5/10"
+      ]
+    },
+    {
+      "id": "M7-11-A",
+      "family": "11",
+      "sourceNo": 11,
+      "variant": 1,
+      "level": 2,
+      "type": "matching",
+      "subtopic": "Bilangan Rasional",
+      "prompt": "Jodohkan pecahan biasa pada lajur kiri dengan bentuk desimalnya.",
+      "difficulty": -0.25,
+      "active": true,
+      "version": 1,
+      "timeOverride": 0,
+      "left": [
+        "3/4",
+        "2/5",
+        "1/8"
+      ],
+      "right": [
+        "0,125",
+        "0,4",
+        "0,75"
+      ]
+    },
+    {
+      "id": "M7-11-B",
+      "family": "11",
+      "sourceNo": 11,
+      "variant": 2,
+      "level": 2,
+      "type": "matching",
+      "subtopic": "Bilangan Rasional",
+      "prompt": "Jodohkan pecahan dengan nilai desimal yang sama.",
+      "difficulty": 0.1,
+      "active": true,
+      "version": 1,
+      "timeOverride": 0,
+      "left": [
+        "1/2",
+        "3/5",
+        "1/4"
+      ],
+      "right": [
+        "0,25",
+        "0,5",
+        "0,6"
+      ]
+    },
+    {
+      "id": "M7-11-C",
+      "family": "11",
+      "sourceNo": 11,
+      "variant": 3,
+      "level": 2,
+      "type": "matching",
+      "subtopic": "Bilangan Rasional",
+      "prompt": "Pasangkan tiap pecahan biasa dengan bentuk desimal yang setara.",
+      "difficulty": 0.45,
+      "active": true,
+      "version": 1,
+      "timeOverride": 0,
+      "left": [
+        "7/10",
+        "3/8",
+        "4/5"
+      ],
+      "right": [
+        "0,375",
+        "0,7",
+        "0,8"
+      ]
+    },
+    {
+      "id": "M7-12-A",
+      "family": "12",
+      "sourceNo": 12,
+      "variant": 1,
+      "level": 2,
+      "type": "matching",
+      "subtopic": "Bilangan Rasional",
+      "prompt": "Jodohkan bilangan pada lajur kiri dengan nilai persen yang setara.",
+      "difficulty": -0.25,
+      "active": true,
+      "version": 1,
+      "timeOverride": 0,
+      "left": [
+        "3/4",
+        "0,12",
+        "2/5"
+      ],
+      "right": [
+        "12%",
+        "40%",
+        "75%"
+      ]
+    },
+    {
+      "id": "M7-12-B",
+      "family": "12",
+      "sourceNo": 12,
+      "variant": 2,
+      "level": 2,
+      "type": "matching",
+      "subtopic": "Bilangan Rasional",
+      "prompt": "Pasangkan pecahan atau desimal dengan persentase yang benar.",
+      "difficulty": 0.1,
+      "active": true,
+      "version": 1,
+      "timeOverride": 0,
+      "left": [
+        "1/2",
+        "0,25",
+        "3/5"
+      ],
+      "right": [
+        "25%",
+        "50%",
+        "60%"
+      ]
+    },
+    {
+      "id": "M7-12-C",
+      "family": "12",
+      "sourceNo": 12,
+      "variant": 3,
+      "level": 2,
+      "type": "matching",
+      "subtopic": "Bilangan Rasional",
+      "prompt": "Jodohkan masing-masing bilangan dengan bentuk persennya.",
+      "difficulty": 0.45,
+      "active": true,
+      "version": 1,
+      "timeOverride": 0,
+      "left": [
+        "1/4",
+        "0,08",
+        "7/10"
+      ],
+      "right": [
+        "25%",
+        "70%",
+        "8%"
+      ]
+    },
+    {
+      "id": "M7-13-A",
+      "family": "13",
+      "sourceNo": 13,
+      "variant": 1,
+      "level": 2,
+      "type": "mcq",
+      "subtopic": "Bilangan Rasional",
+      "prompt": "Ibu membeli tepung sebanyak 3/4 kg dan mentega sebanyak 1/2 kg. Berapa berat total belanjaannya?",
+      "difficulty": -0.25,
+      "active": true,
+      "version": 1,
+      "timeOverride": 0,
+      "options": [
+        "1 1/2",
+        "1 1/4",
+        "1/4",
+        "4/6"
+      ]
+    },
+    {
+      "id": "M7-13-B",
+      "family": "13",
+      "sourceNo": 13,
+      "variant": 2,
+      "level": 2,
+      "type": "mcq",
+      "subtopic": "Bilangan Rasional",
+      "prompt": "Ibu membeli tepung sebanyak 2/3 kg dan mentega sebanyak 1/6 kg. Berapa berat total belanjaannya?",
+      "difficulty": 0.1,
+      "active": true,
+      "version": 1,
+      "timeOverride": 0,
+      "options": [
+        "1 1/6",
+        "2/9",
+        "3/9",
+        "5/6"
+      ]
+    },
+    {
+      "id": "M7-13-C",
+      "family": "13",
+      "sourceNo": 13,
+      "variant": 3,
+      "level": 2,
+      "type": "mcq",
+      "subtopic": "Bilangan Rasional",
+      "prompt": "Ibu membeli tepung sebanyak 5/8 kg dan mentega sebanyak 1/4 kg. Berapa berat total belanjaannya?",
+      "difficulty": 0.45,
+      "active": true,
+      "version": 1,
+      "timeOverride": 0,
+      "options": [
+        "3/8",
+        "6/12",
+        "6/8",
+        "7/8"
+      ]
+    },
+    {
+      "id": "M7-14-A",
+      "family": "14",
+      "sourceNo": 14,
+      "variant": 1,
+      "level": 3,
+      "type": "mcq",
+      "subtopic": "Bilangan Rasional",
+      "prompt": "Seorang penjahit memiliki kain 7/8 meter dan menggunakan 1/3 meter untuk membuat masker. Berapa meter sisa kain?",
+      "difficulty": 0.95,
+      "active": true,
+      "version": 1,
+      "timeOverride": 0,
+      "options": [
+        "13/24",
+        "6/24",
+        "6/5",
+        "8/11"
+      ]
+    },
+    {
+      "id": "M7-14-B",
+      "family": "14",
+      "sourceNo": 14,
+      "variant": 2,
+      "level": 3,
+      "type": "mcq",
+      "subtopic": "Bilangan Rasional",
+      "prompt": "Seorang penjahit memiliki kain 5/6 meter dan menggunakan 1/4 meter untuk membuat masker. Berapa meter sisa kain?",
+      "difficulty": 1.3,
+      "active": true,
+      "version": 1,
+      "timeOverride": 0,
+      "options": [
+        "3/12",
+        "4/10",
+        "4/2",
+        "7/12"
+      ]
+    },
+    {
+      "id": "M7-14-C",
+      "family": "14",
+      "sourceNo": 14,
+      "variant": 3,
+      "level": 3,
+      "type": "mcq",
+      "subtopic": "Bilangan Rasional",
+      "prompt": "Seorang penjahit memiliki kain 7/10 meter dan menggunakan 1/5 meter untuk membuat masker. Berapa meter sisa kain?",
+      "difficulty": 1.65,
+      "active": true,
+      "version": 1,
+      "timeOverride": 0,
+      "options": [
+        "1/2",
+        "2/5",
+        "6/10",
+        "6/5"
+      ]
+    },
+    {
+      "id": "M7-15-A",
+      "family": "15",
+      "sourceNo": 15,
+      "variant": 1,
+      "level": 3,
+      "type": "mcq",
+      "subtopic": "Bilangan Rasional",
+      "prompt": "Pak Hamdan mewakafkan 1/4 bagian tanah untuk madrasah dan 2/5 bagian untuk masjid. Jika sisa tanah untuk pemakaman adalah 1.050 m², berapakah luas seluruh tanahnya?",
+      "difficulty": 0.95,
+      "active": true,
+      "version": 1,
+      "timeOverride": 0,
+      "options": [
+        "2.400 m²",
+        "3.000 m²",
+        "3.200 m²",
+        "3.500 m²"
+      ]
+    },
+    {
+      "id": "M7-15-B",
+      "family": "15",
+      "sourceNo": 15,
+      "variant": 2,
+      "level": 3,
+      "type": "mcq",
+      "subtopic": "Bilangan Rasional",
+      "prompt": "Pak Hamdan mewakafkan 1/5 bagian tanah untuk madrasah dan 3/10 bagian untuk masjid. Jika sisa tanah untuk pemakaman adalah 1.600 m², berapakah luas seluruh tanahnya?",
+      "difficulty": 1.3,
+      "active": true,
+      "version": 1,
+      "timeOverride": 0,
+      "options": [
+        "2.400 m²",
+        "2.800 m²",
+        "3.200 m²",
+        "3.600 m²"
+      ]
+    },
+    {
+      "id": "M7-15-C",
+      "family": "15",
+      "sourceNo": 15,
+      "variant": 3,
+      "level": 3,
+      "type": "mcq",
+      "subtopic": "Bilangan Rasional",
+      "prompt": "Pak Hamdan mewakafkan 1/6 bagian tanah untuk madrasah dan 1/3 bagian untuk masjid. Jika sisa tanah untuk pemakaman adalah 1.250 m², berapakah luas seluruh tanahnya?",
+      "difficulty": 1.65,
+      "active": true,
+      "version": 1,
+      "timeOverride": 0,
+      "options": [
+        "2.000 m²",
+        "2.500 m²",
+        "3.000 m²",
+        "3.750 m²"
+      ]
+    },
+    {
+      "id": "M7-16-A",
+      "family": "16",
+      "sourceNo": 16,
+      "variant": 1,
+      "level": 1,
+      "type": "mcq",
+      "subtopic": "Bilangan Rasional",
+      "prompt": "Hasil dari 2/7 + 3/7 dalam bentuk pecahan paling sederhana adalah ...",
+      "difficulty": -1.6,
+      "active": true,
+      "version": 1,
+      "timeOverride": 0,
+      "options": [
+        "5/14",
+        "5/7",
+        "6/49",
+        "6/7"
+      ]
+    },
+    {
+      "id": "M7-16-B",
+      "family": "16",
+      "sourceNo": 16,
+      "variant": 2,
+      "level": 1,
+      "type": "mcq",
+      "subtopic": "Bilangan Rasional",
+      "prompt": "Hasil dari 4/9 + 2/9 dalam bentuk pecahan paling sederhana adalah ...",
+      "difficulty": -1.25,
+      "active": true,
+      "version": 1,
+      "timeOverride": 0,
+      "options": [
+        "2/3",
+        "2/9",
+        "6/18",
+        "6/81"
+      ]
+    },
+    {
+      "id": "M7-16-C",
+      "family": "16",
+      "sourceNo": 16,
+      "variant": 3,
+      "level": 1,
+      "type": "mcq",
+      "subtopic": "Bilangan Rasional",
+      "prompt": "Hasil dari 3/8 + 1/8 dalam bentuk pecahan paling sederhana adalah ...",
+      "difficulty": -0.9,
+      "active": true,
+      "version": 1,
+      "timeOverride": 0,
+      "options": [
+        "1/2",
+        "2/8",
+        "3/64",
+        "4/16"
+      ]
+    },
+    {
+      "id": "M7-17-A",
+      "family": "17",
+      "sourceNo": 17,
+      "variant": 1,
+      "level": 1,
+      "type": "mcq",
+      "subtopic": "Bilangan Rasional",
+      "prompt": "Hasil dari 5/7 − 2/7 dalam bentuk pecahan paling sederhana adalah ...",
+      "difficulty": -1.6,
+      "active": true,
+      "version": 1,
+      "timeOverride": 0,
+      "options": [
+        "3/0",
+        "3/14",
+        "3/7",
+        "7/7"
+      ]
+    },
+    {
+      "id": "M7-17-B",
+      "family": "17",
+      "sourceNo": 17,
+      "variant": 2,
+      "level": 1,
+      "type": "mcq",
+      "subtopic": "Bilangan Rasional",
+      "prompt": "Hasil dari 7/9 − 2/9 dalam bentuk pecahan paling sederhana adalah ...",
+      "difficulty": -1.25,
+      "active": true,
+      "version": 1,
+      "timeOverride": 0,
+      "options": [
+        "5/0",
+        "5/18",
+        "5/9",
+        "9/9"
+      ]
+    },
+    {
+      "id": "M7-17-C",
+      "family": "17",
+      "sourceNo": 17,
+      "variant": 3,
+      "level": 1,
+      "type": "mcq",
+      "subtopic": "Bilangan Rasional",
+      "prompt": "Hasil dari 7/8 − 3/8 dalam bentuk pecahan paling sederhana adalah ...",
+      "difficulty": -0.9,
+      "active": true,
+      "version": 1,
+      "timeOverride": 0,
+      "options": [
+        "1/2",
+        "10/8",
+        "4/0",
+        "4/16"
+      ]
+    },
+    {
+      "id": "M7-18-A",
+      "family": "18",
+      "sourceNo": 18,
+      "variant": 1,
+      "level": 2,
+      "type": "mcq",
+      "subtopic": "Bilangan Rasional",
+      "prompt": "Hasil penjumlahan 1/2 + 1/4 dalam bentuk sederhana adalah ...",
+      "difficulty": -0.25,
+      "active": true,
+      "version": 1,
+      "timeOverride": 0,
+      "options": [
+        "2/4",
+        "2/6",
+        "3/2",
+        "3/4"
+      ]
+    },
+    {
+      "id": "M7-18-B",
+      "family": "18",
+      "sourceNo": 18,
+      "variant": 2,
+      "level": 2,
+      "type": "mcq",
+      "subtopic": "Bilangan Rasional",
+      "prompt": "Hasil penjumlahan 1/3 + 1/6 dalam bentuk sederhana adalah ...",
+      "difficulty": 0.1,
+      "active": true,
+      "version": 1,
+      "timeOverride": 0,
+      "options": [
+        "1/2",
+        "1/9",
+        "2/3",
+        "2/9"
+      ]
+    },
+    {
+      "id": "M7-18-C",
+      "family": "18",
+      "sourceNo": 18,
+      "variant": 3,
+      "level": 2,
+      "type": "mcq",
+      "subtopic": "Bilangan Rasional",
+      "prompt": "Hasil penjumlahan 2/5 + 1/10 dalam bentuk sederhana adalah ...",
+      "difficulty": 0.45,
+      "active": true,
+      "version": 1,
+      "timeOverride": 0,
+      "options": [
+        "1/2",
+        "2/10",
+        "3/10",
+        "3/15"
+      ]
+    },
+    {
+      "id": "M7-19-A",
+      "family": "19",
+      "sourceNo": 19,
+      "variant": 1,
+      "level": 2,
+      "type": "mcq",
+      "subtopic": "Bilangan Rasional",
+      "prompt": "Hasil dari 3/4 − 1/3 adalah ...",
+      "difficulty": -0.25,
+      "active": true,
+      "version": 1,
+      "timeOverride": 0,
+      "options": [
+        "11/12",
+        "2/1",
+        "4/7",
+        "5/12"
+      ]
+    },
+    {
+      "id": "M7-19-B",
+      "family": "19",
+      "sourceNo": 19,
+      "variant": 2,
+      "level": 2,
+      "type": "mcq",
+      "subtopic": "Bilangan Rasional",
+      "prompt": "Hasil dari 5/6 − 1/4 adalah ...",
+      "difficulty": 0.1,
+      "active": true,
+      "version": 1,
+      "timeOverride": 0,
+      "options": [
+        "3/12",
+        "4/10",
+        "4/2",
+        "7/12"
+      ]
+    },
+    {
+      "id": "M7-19-C",
+      "family": "19",
+      "sourceNo": 19,
+      "variant": 3,
+      "level": 2,
+      "type": "mcq",
+      "subtopic": "Bilangan Rasional",
+      "prompt": "Hasil dari 7/8 − 1/6 adalah ...",
+      "difficulty": 0.45,
+      "active": true,
+      "version": 1,
+      "timeOverride": 0,
+      "options": [
+        "11/24",
+        "17/24",
+        "6/14",
+        "6/2"
+      ]
+    },
+    {
+      "id": "M7-20-A",
+      "family": "20",
+      "sourceNo": 20,
+      "variant": 1,
+      "level": 2,
+      "type": "mcq",
+      "subtopic": "Bilangan Rasional",
+      "prompt": "Santri membeli lem kayu 0,45 kg, kawat 0,125 kg dan manik-manik 0,08 kg. Berapa berat seluruh barang?",
+      "difficulty": -0.25,
+      "active": true,
+      "version": 1,
+      "timeOverride": 0,
+      "options": [
+        "0,555 kg",
+        "0,583 kg",
+        "0,655 kg",
+        "0,680 kg"
+      ]
+    },
+    {
+      "id": "M7-20-B",
+      "family": "20",
+      "sourceNo": 20,
+      "variant": 2,
+      "level": 2,
+      "type": "mcq",
+      "subtopic": "Bilangan Rasional",
+      "prompt": "Santri membeli lem kayu 0,36 kg, kawat 0,145 kg dan manik-manik 0,07 kg. Berapa berat seluruh barang?",
+      "difficulty": 0.1,
+      "active": true,
+      "version": 1,
+      "timeOverride": 0,
+      "options": [
+        "0,475 kg",
+        "0,575 kg",
+        "0,585 kg",
+        "0,675 kg"
+      ]
+    },
+    {
+      "id": "M7-20-C",
+      "family": "20",
+      "sourceNo": 20,
+      "variant": 3,
+      "level": 2,
+      "type": "mcq",
+      "subtopic": "Bilangan Rasional",
+      "prompt": "Santri membeli lem kayu 0,28 kg, kawat 0,135 kg dan manik-manik 0,09 kg. Berapa berat seluruh barang?",
+      "difficulty": 0.45,
+      "active": true,
+      "version": 1,
+      "timeOverride": 0,
+      "options": [
+        "0,405 kg",
+        "0,505 kg",
+        "0,515 kg",
+        "0,605 kg"
+      ]
+    },
+    {
+      "id": "M7-21-A",
+      "family": "21",
+      "sourceNo": 21,
+      "variant": 1,
+      "level": 1,
+      "type": "mcq",
+      "subtopic": "Bilangan Rasional",
+      "prompt": "Hasil dari penjumlahan 15,35 + 4,8 adalah ...",
+      "difficulty": -1.6,
+      "active": true,
+      "version": 1,
+      "timeOverride": 0,
+      "options": [
+        "19,15",
+        "19,43",
+        "20,15",
+        "20,43"
+      ]
+    },
+    {
+      "id": "M7-21-B",
+      "family": "21",
+      "sourceNo": 21,
+      "variant": 2,
+      "level": 1,
+      "type": "mcq",
+      "subtopic": "Bilangan Rasional",
+      "prompt": "Hasil dari penjumlahan 12,47 + 6,8 adalah ...",
+      "difficulty": -1.25,
+      "active": true,
+      "version": 1,
+      "timeOverride": 0,
+      "options": [
+        "18,27",
+        "19,15",
+        "19,27",
+        "20,27"
+      ]
+    },
+    {
+      "id": "M7-21-C",
+      "family": "21",
+      "sourceNo": 21,
+      "variant": 3,
+      "level": 1,
+      "type": "mcq",
+      "subtopic": "Bilangan Rasional",
+      "prompt": "Hasil dari penjumlahan 18,65 + 2,75 adalah ...",
+      "difficulty": -0.9,
+      "active": true,
+      "version": 1,
+      "timeOverride": 0,
+      "options": [
+        "20,40",
+        "21,30",
+        "21,40",
+        "22,40"
+      ]
+    },
+    {
+      "id": "M7-22-A",
+      "family": "22",
+      "sourceNo": 22,
+      "variant": 1,
+      "level": 2,
+      "type": "mcq",
+      "subtopic": "Bilangan Rasional",
+      "prompt": "Hasil perkalian 1/2 × 3/5 dalam bentuk paling sederhana adalah ...",
+      "difficulty": -0.25,
+      "active": true,
+      "version": 1,
+      "timeOverride": 0,
+      "options": [
+        "3/10",
+        "3/7",
+        "4/10",
+        "4/7"
+      ]
+    },
+    {
+      "id": "M7-22-B",
+      "family": "22",
+      "sourceNo": 22,
+      "variant": 2,
+      "level": 2,
+      "type": "mcq",
+      "subtopic": "Bilangan Rasional",
+      "prompt": "Hasil perkalian 2/3 × 3/4 dalam bentuk paling sederhana adalah ...",
+      "difficulty": 0.1,
+      "active": true,
+      "version": 1,
+      "timeOverride": 0,
+      "options": [
+        "1/2",
+        "2/7",
+        "5/7",
+        "6/7"
+      ]
+    },
+    {
+      "id": "M7-22-C",
+      "family": "22",
+      "sourceNo": 22,
+      "variant": 3,
+      "level": 2,
+      "type": "mcq",
+      "subtopic": "Bilangan Rasional",
+      "prompt": "Hasil perkalian 3/5 × 5/9 dalam bentuk paling sederhana adalah ...",
+      "difficulty": 0.45,
+      "active": true,
+      "version": 1,
+      "timeOverride": 0,
+      "options": [
+        "1/3",
+        "15/14",
+        "3/45",
+        "8/14"
+      ]
+    },
+    {
+      "id": "M7-23-A",
+      "family": "23",
+      "sourceNo": 23,
+      "variant": 1,
+      "level": 3,
+      "type": "mcq",
+      "subtopic": "Bilangan Rasional",
+      "prompt": "Pedagang memiliki 3/4 kuintal gula pasir. Jika 2/3 dari seluruh persediaan telah terjual, berapa kuintal gula yang terjual?",
+      "difficulty": 0.95,
+      "active": true,
+      "version": 1,
+      "timeOverride": 0,
+      "options": [
+        "1/2",
+        "17/12",
+        "5/7",
+        "6/7"
+      ]
+    },
+    {
+      "id": "M7-23-B",
+      "family": "23",
+      "sourceNo": 23,
+      "variant": 2,
+      "level": 3,
+      "type": "mcq",
+      "subtopic": "Bilangan Rasional",
+      "prompt": "Pedagang memiliki 5/6 kuintal gula pasir. Jika 3/5 dari seluruh persediaan telah terjual, berapa kuintal gula yang terjual?",
+      "difficulty": 1.3,
+      "active": true,
+      "version": 1,
+      "timeOverride": 0,
+      "options": [
+        "1/2",
+        "15/11",
+        "2/5",
+        "8/11"
+      ]
+    },
+    {
+      "id": "M7-23-C",
+      "family": "23",
+      "sourceNo": 23,
+      "variant": 3,
+      "level": 3,
+      "type": "mcq",
+      "subtopic": "Bilangan Rasional",
+      "prompt": "Pedagang memiliki 4/5 kuintal gula pasir. Jika 3/8 dari seluruh persediaan telah terjual, berapa kuintal gula yang terjual?",
+      "difficulty": 1.65,
+      "active": true,
+      "version": 1,
+      "timeOverride": 0,
+      "options": [
+        "12/13",
+        "3/10",
+        "4/10",
+        "7/13"
+      ]
+    },
+    {
+      "id": "M7-24-A",
+      "family": "24",
+      "sourceNo": 24,
+      "variant": 1,
+      "level": 3,
+      "type": "mcq",
+      "subtopic": "Bilangan Rasional",
+      "prompt": "Hasil 2/3 ÷ 4/5 adalah ...",
+      "difficulty": 0.95,
+      "active": true,
+      "version": 1,
+      "timeOverride": 0,
+      "options": [
+        "15/8",
+        "3/10",
+        "5/6",
+        "8/15"
+      ]
+    },
+    {
+      "id": "M7-24-B",
+      "family": "24",
+      "sourceNo": 24,
+      "variant": 2,
+      "level": 3,
+      "type": "mcq",
+      "subtopic": "Bilangan Rasional",
+      "prompt": "Hasil 3/4 ÷ 2/5 adalah ...",
+      "difficulty": 1.3,
+      "active": true,
+      "version": 1,
+      "timeOverride": 0,
+      "options": [
+        "15/8",
+        "5/6",
+        "6/20",
+        "8/15"
+      ]
+    },
+    {
+      "id": "M7-24-C",
+      "family": "24",
+      "sourceNo": 24,
+      "variant": 3,
+      "level": 3,
+      "type": "mcq",
+      "subtopic": "Bilangan Rasional",
+      "prompt": "Hasil 5/6 ÷ 2/3 adalah ...",
+      "difficulty": 1.65,
+      "active": true,
+      "version": 1,
+      "timeOverride": 0,
+      "options": [
+        "10/18",
+        "2/5",
+        "4/5",
+        "5/4"
+      ]
+    },
+    {
+      "id": "M7-25-A",
+      "family": "25",
+      "sourceNo": 25,
+      "variant": 1,
+      "level": 3,
+      "type": "mcq",
+      "subtopic": "Bilangan Rasional",
+      "prompt": "Ibu mempunyai 5 kg tepung. Jika setiap kantong berisi 1/4 kg, berapa kantong yang dibutuhkan?",
+      "difficulty": 0.95,
+      "active": true,
+      "version": 1,
+      "timeOverride": 0,
+      "options": [
+        "10 kantong",
+        "15 kantong",
+        "20 kantong",
+        "25 kantong"
+      ]
+    },
+    {
+      "id": "M7-25-B",
+      "family": "25",
+      "sourceNo": 25,
+      "variant": 2,
+      "level": 3,
+      "type": "mcq",
+      "subtopic": "Bilangan Rasional",
+      "prompt": "Ibu mempunyai 6 kg tepung. Jika setiap kantong berisi 1/3 kg, berapa kantong yang dibutuhkan?",
+      "difficulty": 1.3,
+      "active": true,
+      "version": 1,
+      "timeOverride": 0,
+      "options": [
+        "12 kantong",
+        "16 kantong",
+        "18 kantong",
+        "24 kantong"
+      ]
+    },
+    {
+      "id": "M7-25-C",
+      "family": "25",
+      "sourceNo": 25,
+      "variant": 3,
+      "level": 3,
+      "type": "mcq",
+      "subtopic": "Bilangan Rasional",
+      "prompt": "Ibu mempunyai 8 kg tepung. Jika setiap kantong berisi 1/4 kg, berapa kantong yang dibutuhkan?",
+      "difficulty": 1.65,
+      "active": true,
+      "version": 1,
+      "timeOverride": 0,
+      "options": [
+        "16 kantong",
+        "24 kantong",
+        "32 kantong",
+        "36 kantong"
+      ]
+    }
+  ]
+}
