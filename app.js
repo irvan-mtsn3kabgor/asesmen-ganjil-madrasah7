@@ -116,8 +116,25 @@ async function skip(){if(S.busy)return;if(!confirm('Lewati soal ini tanpa jawaba
 let syncAttempted='';
 function syncPage(){const s=S.session;layout(`<div class="overlay-wrap"><section class="card dialog center"><span class="pill">Level ${s.level}</span><h2>Jawaban tersimpan di perangkat</h2><p>Sinkronkan jawaban ke server untuk melanjutkan. Jangan hapus data browser atau pindah perangkat.</p><div id="inline-message"></div><button id="sync-now" class="btn btn-block" onclick="App.syncNow()">Kirim jawaban</button></section></div>`);const key=s.sessionId+':'+s.level;if(syncAttempted!==key){syncAttempted=key;setTimeout(()=>{if(S.page==='sync'&&!S.busy)syncNow();},150+Math.random()*1500);}}
 async function syncNow(){if(S.busy||S.page!=='sync')return;const b=document.getElementById('sync-now');if(b){b.disabled=true;b.textContent='Mengirim jawaban…';}await run(async()=>{S.session=await api('sync',{sessionId:S.session.sessionId,token:S.token});setPageFromSession();});if(S.page==='sync'&&b){b.disabled=false;b.textContent='Coba kirim kembali';}}
-function transition(){const s=S.session;layout(`<div class="overlay-wrap"><section class="card dialog center"><span class="pill">Level ${s.level} selesai</span><h2>Level ${s.level} telah selesai</h2><p>Selanjutnya kamu akan mengerjakan Level ${s.nextLevel||s.level+1} sebanyak ${Number(s.exam.quotas[s.nextLevel||s.level+1]||0)} soal.</p><button class="btn" onclick="App.nextLevel()">Lanjutkan</button><div id="inline-message"></div></section></div>`);}
-async function nextLevel(){await run(async()=>{S.session=await api('nextLevel',{sessionId:S.session.sessionId,token:S.token});setPageFromSession();});}
+function transition(){
+ const s=S.session, next=s.nextLevel||s.level+1;
+ const key='amm.v2.transition.'+s.sessionId+'.'+s.level;
+ let deadline=0;try{deadline=Number(localStorage.getItem(key))||0;}catch(e){}
+ if(!deadline){deadline=clock()+15000;try{localStorage.setItem(key,String(deadline));}catch(e){}}
+ layout(`<div class="overlay-wrap"><section class="card dialog center"><span class="pill">Level ${s.level} selesai</span><h2>Level ${s.level} telah selesai</h2><p>Selanjutnya kamu akan mengerjakan Level ${next} sebanyak ${Number(s.exam.quotas[next]||0)} soal.</p><div class="level-countdown" id="level-countdown" aria-label="Sisa waktu jeda">15</div><div class="progress-track"><div class="progress-fill" id="level-countdown-bar"></div></div><p class="muted" id="level-countdown-status" role="status">Level berikutnya dimulai otomatis setelah hitung mundur selesai.</p><button class="btn btn-block" id="level-retry" onclick="App.nextLevel()" hidden>Coba masuk kembali</button><div id="inline-message"></div></section></div>`);
+ const tick=()=>{if(S.page!=='transition'||S.session!==s){clearInterval(timerHandle);return;}const left=Math.max(0,deadline-clock());document.getElementById('level-countdown').textContent=String(Math.ceil(left/1000));document.getElementById('level-countdown-bar').style.width=Math.min(100,left/15000*100)+'%';if(left===0&&!S.busy){clearInterval(timerHandle);nextLevel();}};
+ timerHandle=setInterval(tick,200);tick();
+}
+async function nextLevel(){
+ if(S.busy||S.page!=='transition')return;
+ const s=S.session;const key='amm.v2.transition.'+s.sessionId+'.'+s.level;
+ clearInterval(timerHandle);S.busy=true;
+ const retry=document.getElementById('level-retry'),status=document.getElementById('level-countdown-status');
+ if(retry)retry.hidden=true;if(status)status.textContent='Memuat level berikutnya…';
+ try{const out=await api('nextLevel',{sessionId:s.sessionId,token:S.token});if(S.session!==s)return;S.session=out;try{localStorage.removeItem(key);}catch(e){}loadDraft();setPageFromSession();}
+ catch(err){showError(err.message||err);if(status)status.textContent='Level berikutnya belum dapat dimuat. Jawaban level sebelumnya sudah disinkronkan.';if(retry)retry.hidden=false;}
+ finally{S.busy=false;}
+}
 function finish(){layout(`<div class="overlay-wrap"><section class="card dialog center"><div style="font-size:48px">🎉</div><h2>Anda telah menyelesaikan asesmen</h2><p>Seluruh jawabanmu sudah diterima server. Tekan tombol di bawah untuk melihat hasil belajarmu.</p>${S.session.status==='auto'?'<div class="notice">Sesi berakhir otomatis karena batas durasi atau tidak aktif.</div>':''}<button class="btn" onclick="App.showResult()">Lihat Hasil</button><div id="inline-message"></div></section></div>`);}
 async function showResult(){await run(async()=>{S.session=await api('showResult',{sessionId:S.session.sessionId,token:S.token});setPageFromSession();sound(true);});}
 function result(){const s=S.session;const score=s.score||0;const msg=score>=80?'Selamat! Hasil belajarmu sangat baik.':score>=60?'Kerja bagus! Terus tingkatkan kemampuanmu.':'Tetap semangat! Pelajari lagi materinya dan coba kembali.';
