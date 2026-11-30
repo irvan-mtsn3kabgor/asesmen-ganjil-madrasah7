@@ -1,0 +1,1 @@
+Ganti hanya index.html, styles.css dan app.js di GitHub. Jangan ubah Code.gs, assessment.js, config.js, atau bank soal. Uji dashboard di HP dan komputer. Versi ini tidak mengubah mekanisme sinkronisasi.
